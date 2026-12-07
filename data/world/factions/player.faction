@@ -1,0 +1,53 @@
+{
+  "id": "player",
+  "flags": [
+    {
+      "logo": "graphics/kete_heraldry/sunblade_flag.png",
+      "crest": "graphics/kete_heraldry/sunblade_crest.png"
+    },
+    {
+      "logo": "graphics/kete_heraldry/silver_eagle_flag.png",
+      "crest": "graphics/kete_heraldry/silver_eagle_crest.png"
+    },
+    {
+      "logo": "graphics/kete_heraldry/golden_serpent_flag.png",
+      "crest": "graphics/kete_heraldry/golden_serpent_crest.png"
+    },
+    {
+      "logo": "graphics/kete_heraldry/orbital_prism_flag.png",
+      "crest": "graphics/kete_heraldry/orbital_prism_crest.png"
+    },
+    {
+      "logo": "graphics/kete_heraldry/forge_hammer_flag.png",
+      "crest": "graphics/kete_heraldry/forge_hammer_crest.png"
+    },
+    {
+      "logo": "graphics/kete_heraldry/nautilus_compass_flag.png",
+      "crest": "graphics/kete_heraldry/nautilus_compass_crest.png"
+    },
+    {
+      "logo": "graphics/kete_heraldry/lantern_flag.png",
+      "crest": "graphics/kete_heraldry/lantern_crest.png"
+    },
+    {
+      "logo": "graphics/kete_heraldry/twin_comets_flag.png",
+      "crest": "graphics/kete_heraldry/twin_comets_crest.png"
+    },
+    {
+      "logo": "graphics/kete_heraldry/circuit_tree_flag.png",
+      "crest": "graphics/kete_heraldry/circuit_tree_crest.png"
+    },
+    {
+      "logo": "graphics/kete_heraldry/shattered_eclipse_flag.png",
+      "crest": "graphics/kete_heraldry/shattered_eclipse_crest.png"
+    },
+    {
+      "logo": "graphics/kete_heraldry/winged_scarab_flag.png",
+      "crest": "graphics/kete_heraldry/winged_scarab_crest.png"
+    },
+    {
+      "logo": "graphics/kete_heraldry/mountain_star_flag.png",
+      "crest": "graphics/kete_heraldry/mountain_star_crest.png"
+    }
+  ]
+}

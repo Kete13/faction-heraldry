@@ -1,0 +1,9 @@
+{
+  "id": "kete_faction_heraldry",
+  "name": "Faction Heraldry",
+  "author": "Kete",
+  "version": "1.0.0",
+  "gameVersion": "0.98.5a-RC4",
+  "description": "Twelve matching banner and crest pairs selectable as player faction flags. Cosmetic; no dependencies.",
+  "originalGameVersion": "0.98a-RC8"
+}
