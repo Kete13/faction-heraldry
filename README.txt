@@ -8,4 +8,4 @@ Includes 12 matching banner/crest pairs. No dependencies or gameplay scripts.
 
 Images are fitted without stretching onto 410x256 banner and 256x256 crest transparent canvases.
 Source sheet dividers and presentation background have been removed.
-Compatible with Starsector 0.98a RC8. In-game testing is still required.
+Compatible with Starsector 0.98.5a-RC8. In-game testing is still required.
